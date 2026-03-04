@@ -1,11 +1,11 @@
 [![MasterHead](https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/276092080/original/eebc27c21f6949b2a0ba4e70755c624cbeb85546/develop-rest-api-with-java-spring-boot-web-services-and-web-apis.jpg)]
+
 <h1 align="center">Hi 👋, I'm Aritra Manna</h1>
 <h3 align="center">A passionate software developer from India</h3>
 <img align="right" alt="Coding" width="400" src="https://static.vecteezy.com/system/resources/previews/055/912/638/non_2x/programmer-working-at-a-desktop-with-multiple-monitors-vector.jpg">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aritrama12&label=Profile%20views&color=0e75b6&style=flat" alt="aritrama12" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aritrama12" alt="aritrama12" /></a> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=aritrama12&label=Profile%20views&color=0e75b6&style=flat" alt="aritrama12" /> </p>
 
 - 🌱 I’m currently learning **Spring Boot**
 
